@@ -4,7 +4,7 @@
 
 ## 下载
 
-按输入法选一行。压缩包内附安装说明，微软拼音版需要运行独立的托盘程序。
+按输入法选一行。压缩包内附安装说明，**微信输入法版和微软拼音版的动画由独立外挂程序绘制，需要在后台运行。** 微信版首次运行默认开启登录自启，可在托盘关闭。
 
 | 输入法 | 版本 | 下载压缩包 | 直接下载皮肤 | 使用说明 |
 | --- | --- | --- | --- | --- |
@@ -12,7 +12,7 @@
 | QQ 拼音 | 1.9.1 | [QQ 版 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/qq-v1.9.1/jiqi-cat-qq-1.9.1.zip) | [QQ .qpys](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/qq/极其猫条·星眠%201.9.1.qpys) | [QQ 教程](qq/使用教程.txt) |
 | 水杉输入法 | v1.3.0 / v1.2.0 | [0.9.0 双款 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/msime-v1.3.0/jiqi-cat-msime-1.3.0-windows.zip) / [旧版合一 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/msime-v1.3.0/jiqi-cat-msime-1.2.0-windows-legacy.zip) | [皮肤目录](msime/skins) | [水杉说明与教程](msime/README.md) |
 | 微软拼音 | 0.9 | [微软拼音 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/microsoft-pinyin-v0.9/jiqi-cat-microsoft-pinyin-0.9.zip) | [纯色肚皮背景](microsoft-pinyin/星眠肚皮.jpg) | [微软拼音教程](microsoft-pinyin/使用教程.txt) |
-| 微信输入法 | 计划中 | 暂未发布 | — | — |
+| 微信输入法 | 0.5 | [微信版 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/wetype-v0.5/jiqi-cat-wetype-0.5.zip) | 外挂悬浮程序 | [微信版教程](wetype/使用教程.txt) |
 
 搜狗拼音和 QQ 拼音下载 ZIP 后先解压，双击对应的皮肤文件按提示启用；水杉输入法需解压后将皮肤文件夹复制到水杉外部皮肤目录，详见[水杉安装说明](msime/README.md)。打开记事本，切换到中文输入，键入 `jiqi`，先别按空格，就能看到候选框。
 
@@ -23,6 +23,7 @@
 - [`sogou/`](sogou/)：Windows 搜狗拼音皮肤（`.ssf`）、使用教程与预览图
 - [`qq/`](qq/)：Windows QQ 拼音皮肤（`.qpys`）、使用教程与预览图
 - [`microsoft-pinyin/`](microsoft-pinyin/) 包含微软拼音版的使用说明、纯色背景和预览图，程序随 ZIP 发布。
+- [`wetype/`](wetype/) 包含微信输入法版的使用说明和动画预览，程序随 ZIP 发布。
 - [`msime/`](msime/)：Windows 水杉输入法移植版（0.9.0 双款包、旧版合一包、皮肤源码、说明与预览图）
 
 ## 搜狗拼音 · 星眠轻摇
@@ -56,6 +57,16 @@
 
 已在 Windows 11 25H2 横排候选栏上试用。系统版本、缩放和贴边位置可能影响跟随效果。程序未签名，校验值见发布页。[安装和卸载说明](microsoft-pinyin/使用教程.txt)
 
+## 微信输入法 · 星眠（外挂悬浮版）
+
+**这是独立运行的 Windows 托盘程序，不是微信输入法原生皮肤。** 它跟随横排候选栏绘制猫头、边框和尾巴。候选词、底色和选词操作仍由微信输入法负责。
+
+![微信输入法横排候选栏与星眠动画合成预览](wetype/preview.gif)
+
+[下载微信版 0.5](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/wetype-v0.5/jiqi-cat-wetype-0.5.zip)，解压到固定目录后运行 **StarCatWeType.exe**。首次运行默认开启「登录时自动启动」。右键托盘猫头可取消自启、暂停、调整肚皮厚度或退出。退出后装饰消失，输入法照常使用。
+
+在 Windows 11 25H2、微信输入法 3.0.4.51 下试用。快速输入时可能有短暂延迟，Windows 搜索等系统面板可能遮住装饰。程序未签名，校验值见[发布页](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/tag/wetype-v0.5)。[使用和卸载说明](wetype/使用教程.txt)
+
 ## 水杉输入法 · 星眠轻摇
 
 由 [@Muou2023](https://github.com/Muou2023) 基于搜狗版 v1.2 移植，提供适用于 Windows 水杉 0.9.0 的双款皮肤（`v1.3.0`，含「猫条」与「探头」）以及适用于旧版客户端的横竖排合一皮肤（`v1.2.0`）。
@@ -74,5 +85,5 @@
 
 感谢所有为本项目提供制作、移植与支持的贡献者：
 
-- [@yyyyolo7a79-sketch](https://github.com/yyyyolo7a79-sketch) — 原作与维护（Windows 搜狗拼音、QQ 拼音皮肤及微软拼音动态装饰）
+- [@yyyyolo7a79-sketch](https://github.com/yyyyolo7a79-sketch) — 原作与维护（Windows 搜狗拼音、QQ 拼音皮肤及微软拼音、微信输入法动态装饰）
 - [@Muou2023](https://github.com/Muou2023) — Windows 水杉输入法移植版（0.9.0 双款皮肤与旧版横竖排合一皮肤，[#1](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/1)）
