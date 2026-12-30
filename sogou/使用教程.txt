@@ -3,7 +3,7 @@ Windows 搜狗拼音输入法使用教程
 
 一、安装皮肤
 1. 确认电脑已安装 Windows 版搜狗拼音输入法。
-2. 右键点击 Release.zip，选择「全部解压」，打开解压后的文件夹。
+2. 右键点击 jiqi-cat-sogou-1.2.zip，选择「全部解压」，打开解压后的文件夹。
 3. 双击「极其猫条·星眠轻摇 1.2.ssf」，按搜狗提示确认安装或启用。
 4. 按 Win + 空格切换到搜狗拼音，打开记事本，在中文模式下输入 jiqi。
    暂时不要按空格上屏，就能看到候选框。
@@ -24,4 +24,4 @@ Windows 搜狗拼音输入法使用教程
   在搜狗皮肤管理中选回原皮肤或默认皮肤即可。
 
 后续版本
-https://github.com/yyyyolo7a79-sketch/jiqi-cat-sogou/releases
+https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases
