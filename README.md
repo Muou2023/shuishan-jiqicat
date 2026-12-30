@@ -4,6 +4,8 @@
 
 [下载 Release.zip](https://github.com/yyyyolo7a79-sketch/jiqi-cat-sogou/releases/latest/download/Release.zip) · [使用教程](使用教程.txt) · [版本记录](https://github.com/yyyyolo7a79-sketch/jiqi-cat-sogou/releases)
 
+使用 Windows 水杉输入法？请查看[水杉 0.9.0 移植版的下载与安装说明](msime/README.md)。
+
 ![横排动画预览](preview/preview.gif)
 
 ## 安装
