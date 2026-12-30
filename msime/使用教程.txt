@@ -19,5 +19,5 @@ Windows 水杉输入法 0.9.0 使用教程
 · 想恢复默认外观：将主题切换为「跟随系统」。如要卸载，再移走这两个文件夹并刷新皮肤。
 
 四、搜狗用户
-仓库根目录的「极其猫条·星眠轻摇 1.2.ssf」仅供 Windows 搜狗拼音使用。安装搜狗后双击该文件，按搜狗提示应用。搜狗原版说明：
-https://github.com/yyyyolo7a79-sketch/jiqi-cat-sogou
+仓库 sogou/ 目录下的「极其猫条·星眠轻摇 1.2.ssf」仅供 Windows 搜狗拼音使用。安装搜狗后双击该文件，按搜狗提示应用。项目主页与各输入法说明：
+https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin
