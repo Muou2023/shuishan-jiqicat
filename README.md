@@ -1,21 +1,46 @@
-# 极其猫条 · 星眠轻摇
+# 极其猫条 · 星眠轻摇｜水杉输入法
 
-为 Windows 搜狗拼音输入法制作的动态皮肤。猫猫趴在候选框左边，眨眼、轻晃脑袋和耳朵，右边的尾巴跟着摇。
+适配 **Windows 水杉输入法 0.9.0** 的动态候选窗皮肤。喜欢猫猫趴在候选框两端，选「猫条」；想给竖排候选词多留点空间，选「探头」。
 
-[下载 Release.zip](https://github.com/yyyyolo7a79-sketch/jiqi-cat-sogou/releases/latest/download/Release.zip) · [使用教程](使用教程.txt) · [版本记录](https://github.com/yyyyolo7a79-sketch/jiqi-cat-sogou/releases)
+**[下载水杉皮肤 v1.3.0（ZIP，含两款）](downloads/jiqi-cat-v1.3.0-windows.zip?raw=1)** · [使用教程](使用教程.txt) · [搜狗原版](https://github.com/yyyyolo7a79-sketch/jiqi-cat-sogou)
 
-![横排动画预览](preview/preview.gif)
+| 猫条 · 推荐横排 | 探头 · 推荐竖排 |
+| :---: | :---: |
+| <img src="skins/jiqi-cat/preview.png" alt="猫头在左、尾巴在右的横排候选框" width="391"> | <img src="skins/jiqi-cat-peek/preview.png" alt="猫头从左上角探出的竖排候选框" width="249"> |
+| `jiqi-cat` | `jiqi-cat-peek` |
 
-## 安装
+以上是静态示意图。两款都支持横排、竖排和深浅色模式，使用浅粉面板、紫色文字与玫红色首选词。猫头和尾巴使用 32 帧循环动图，悬浮工具栏使用静态猫头。
 
-1. 下载上方的 **Release.zip**，右键选择「全部解压」。
-2. 双击解压后的 **极其猫条·星眠轻摇 1.2.ssf**，按搜狗提示应用皮肤。
-3. 在记事本里切换到搜狗拼音，输入 `jiqi`，查看候选框。
+## 安装与启用
 
-## v1.2 效果预览
+1. 下载上方 ZIP 并**全部解压**。水杉读取的是文件夹，不是 ZIP 或搜狗的 `.ssf` 文件。
+2. 在水杉 **设置 → 主题 → 外部皮肤** 中点 **打开目录**。把解压出的 `jiqi-cat` 和 `jiqi-cat-peek` 两个文件夹并排复制进去。升级前如有自定义修改，请先把旧文件夹备份到皮肤目录之外。
+3. 点 **刷新皮肤**，切换到 **自定义主题**，为浅色和深色模式选择喜欢的皮肤。两种模式可以选同一款。
+4. 打开记事本，切到水杉中文输入模式，输入 `jiqimao`，先不要按空格，查看候选框。
 
-![状态栏、横排和竖排布局](preview/check.png)
+复制完成后，点「打开目录」应该能直接看到以下两层结构：
 
-状态栏使用单独裁切的猫头。横排加大了候选词下方的留白，竖排只在文字后方保留底色。上图为模拟预览，实际字号和动画显示可能随搜狗版本及系统缩放变化。
+```text
+皮肤目录/
+├── jiqi-cat/
+│   ├── skin.toml
+│   ├── preview.png
+│   └── assets/
+└── jiqi-cat-peek/
+    ├── skin.toml
+    ├── preview.png
+    └── assets/
+```
 
-皮肤适用于 Windows 版搜狗拼音。小狼毫和手机端无法直接使用这个 .ssf 文件。
+## 升级到 0.9.0 后常见问题
+
+- **列表里没有皮肤**：以设置页打开的目录为准。检查 `skin.toml` 是否多套了一层文件夹，不要改动两款皮肤的目录名。
+- **列表里有，打字时却是默认样式**：确认已选自定义主题，并检查当前深浅色模式对应的皮肤。若设置页一直开着，请重新打开并刷新。
+- **改成竖排后猫头没有自动切换**：0.9.0 不按横竖排筛选单个挂件。为了避免两个猫头重叠，v1.3.0 将两种造型拆成独立皮肤。切换排布后需手动选另一款造型。
+- **动图不播放**：检查 Windows「设置 → 辅助功能 → 视觉效果 → 动画效果」。可在候选框弹出后观察几秒；工具栏头像本身是静态的。
+
+## 来源与验证
+
+移植自 [yyyyolo7a79-sketch 的搜狗皮肤 v1.2](https://github.com/yyyyolo7a79-sketch/jiqi-cat-sogou)，保留原版 `.ssf` 和 `preview/` 里的搜狗预览。原角色和素材权利归各自权利人，本仓库不另行授予素材使用许可。
+
+水杉 Windows 0.9.0 自带的 `list_candidate_skins` 已识别这两款 `canvas` 皮肤，未报告加载错误。预览并非实机截图，实际显示受字号、系统缩放和客户端渲染影响。详见[水杉 0.9.0 皮肤包作者指南](https://github.com/metasequoiaime/msime/blob/windows-v0.9.0/docs/skin-packages.md)。
