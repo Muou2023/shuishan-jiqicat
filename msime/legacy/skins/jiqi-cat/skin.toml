@@ -1,0 +1,216 @@
+# 水杉输入法皮肤（schema_version 2 · base = "canvas"）
+# 移植自搜狗拼音皮肤「极其猫条 · 星眠轻摇 1.2」（作者 PC）。
+# 横排：头尾用两张 APNG，面板单独伸缩，换行时不会拉长角色。
+# 竖排：猫猫头从面板左侧探出，候选纵向增长时只拉伸中间的纯色面板；
+# 悬浮工具栏：原版猫头状态栏（158×56），中/英、标点、菜单按钮按原位置摆放。
+
+schema_version = 2
+id = "jiqi-cat"
+name = "极其猫条·星眠轻摇"
+version = "1.2.0"
+author = "PC"
+description = "搜狗皮肤「极其猫条·星眠轻摇」水杉移植版：横排动态猫条，竖排猫头面板，配套猫头状态栏。"
+base = "canvas"
+
+[supports]
+layouts = ["horizontal", "vertical"]
+themes = ["dark", "light"]
+
+[candidate_window]
+shadow = "none"
+page_arrows = false
+expand_panel = false
+item_gap = 4
+item_padding_right = 5
+number_gap = 3
+number_inset = 5
+item_extra_height = 3
+# 高亮/悬停圆角（本皮肤把选中底色设为透明，仅作兜底）。
+item_corner_radius_dip = 8
+# 预编辑行与候选之间的距离：让拼音落在面板上半区、候选落在下半区。
+line_gap_dip = 4
+# 原版字体（skin.ini 的 font_ch = 微软雅黑）。
+font_family = "微软雅黑"
+
+[candidate_window.horizontal]
+min_width_dip = 202
+
+[candidate_window.vertical]
+min_width_dip = 156
+fit_content = true
+
+# 星芒和圆角留在固定区域，中心与四边随文字伸缩。
+[candidate_window.border_image]
+source = "assets/panel.png"
+slice_dip = [40, 56]
+width_dip = [20, 28]
+fill = true
+
+[candidate_window.content_insets_dip]
+top = 12
+right = 15
+bottom = 13
+left = 12
+clamp_to_border = false
+
+[candidate_window.outer_insets_dip]
+top = 52
+right = 39
+bottom = 52
+left = 104
+
+[candidate_window.outer_insets_dip.vertical]
+top = 38
+right = 0
+bottom = 50
+left = 84
+
+[[candidate_window.decorations]]
+image = "assets/head.png"
+anchor = "left"
+width_dip = 160
+height_dip = 144
+offset_x_dip = -104
+offset_y_dip = 0
+z_index = -1
+layouts = ["horizontal"]
+
+[[candidate_window.decorations]]
+image = "assets/tail.png"
+anchor = "right"
+width_dip = 54
+height_dip = 144
+offset_x_dip = 39
+offset_y_dip = 0
+z_index = -1
+layouts = ["horizontal"]
+
+[[candidate_window.decorations]]
+image = "assets/peek.png"
+anchor = "top-left"
+width_dip = 92
+height_dip = 132
+offset_x_dip = -84
+offset_y_dip = -38
+z_index = -1
+layouts = ["vertical"]
+
+# ---------- 配色（面板是浅粉底，深浅两套主题共用同一套阅读配色） ----------
+# 取色自原 skin.ini：
+#   pinyin_color        0x542843 -> #432854
+#   zhongwen_color      0x804155 -> #554180
+#   zhongwen_first_color 0x7938ad -> #ad3879
+[candidate.dark]
+surface = "#fff4f5"
+border = "#b79ad9"
+accent = "#ad3879"
+selected = "transparent"
+hover = "rgba(173, 56, 121, 0.08)"
+text = "#554180"
+number = "#554180"
+candidate_text = "#554180"
+preedit_text = "#432854"
+preedit_caret = "#ad3879"
+selected_text = "#ad3879"
+selected_number = "#ad3879"
+selected_bar = "#ad3879"
+show_selected_bar = false
+translation = "#8268a6"
+selected_translation = "#ad3879"
+preedit_background = "transparent"
+preedit_divider = "#e0cce6"
+
+[candidate.dark.menu]
+background = "#fff4f5"
+border = "#b79ad9"
+text = "#554180"
+hover = "#f3e2f2"
+
+[candidate.light]
+surface = "#fff4f5"
+border = "#b79ad9"
+accent = "#ad3879"
+selected = "transparent"
+hover = "rgba(173, 56, 121, 0.08)"
+text = "#554180"
+number = "#554180"
+candidate_text = "#554180"
+preedit_text = "#432854"
+preedit_caret = "#ad3879"
+selected_text = "#ad3879"
+selected_number = "#ad3879"
+selected_bar = "#ad3879"
+show_selected_bar = false
+translation = "#8268a6"
+selected_translation = "#ad3879"
+preedit_background = "transparent"
+preedit_divider = "#e0cce6"
+
+[candidate.light.menu]
+background = "#fff4f5"
+border = "#b79ad9"
+text = "#554180"
+hover = "#f3e2f2"
+
+# ---------- 悬浮工具栏：原版猫头状态栏（图片模式） ----------
+# bar.png 158×56：左边是猫猫头，右边是浅粉胶囊底，三个按钮位置取自 skin.ini：
+#   cn_en_pos  = 71,16
+#   biaodian_pos = 98,16
+#   menu_pos   = 125,16
+# 每个按钮 24×24，贴图里已经带浅粉圆底，图片在按钮框内等比缩放。
+[toolbar]
+mode = "image"
+image = "assets/bar.png"
+image_width_dip = 158
+image_height_dip = 56
+
+[toolbar.dark]
+icon = "#554180"
+hover = "rgba(173, 56, 121, 0.10)"
+handle = "#ad3879"
+divider = "rgba(173, 56, 121, 0.20)"
+border = "#b79ad9"
+background = "#fff4f5"
+
+[toolbar.light]
+icon = "#554180"
+hover = "rgba(173, 56, 121, 0.10)"
+handle = "#ad3879"
+divider = "rgba(173, 56, 121, 0.20)"
+border = "#b79ad9"
+background = "#fff4f5"
+
+[toolbar.buttons.status]
+x_dip = 71
+y_dip = 16
+width_dip = 24
+height_dip = 24
+icon_size_dip = 16
+
+[toolbar.buttons.status.images]
+cn = "assets/b000.png"
+en = "assets/b001.png"
+caps = "assets/b002.png"
+en-candidate = "assets/b002.png"
+
+[toolbar.buttons.punctuation]
+x_dip = 98
+y_dip = 16
+width_dip = 24
+height_dip = 24
+image = "assets/b100.png"
+
+[toolbar.buttons.punctuation.images]
+cn = "assets/b100.png"
+en = "assets/b101.png"
+
+[toolbar.buttons.settings]
+x_dip = 125
+y_dip = 16
+width_dip = 24
+height_dip = 24
+image = "assets/b200.png"
+
+[license]
+source = "https://github.com/yyyyolo7a79-sketch/jiqi-cat-sogou · 极其猫条·星眠轻摇 1.2"
+assets = "原角色与原皮肤素材权利归原作者，未核实再分发授权。"
