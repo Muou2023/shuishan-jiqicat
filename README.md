@@ -4,18 +4,20 @@
 
 ## 下载
 
-按输入法选一行。压缩包内附安装说明，**微信输入法版和微软拼音版的动画由独立外挂程序绘制，需要在后台运行。** 微信版首次运行默认开启登录自启，微软版需右键托盘猫头勾选「登录时自动启动」。
+按输入法选一行。压缩包内附安装说明，**微信输入法版和微软拼音版的动画由独立外挂程序绘制，需要在后台运行。** 两版首次运行默认开启「登录时自动启动」。手动双击时，提示窗与托盘菜单共用同一个自启开关，取消后会记住选择。关闭提示窗后动画继续运行，启用自启后，下次登录时静默启动。
 
 | 输入法 | 版本 | 下载压缩包 | 直接下载皮肤 | 使用说明 |
 | --- | --- | --- | --- | --- |
 | 搜狗拼音 | 1.2 | [搜狗版 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/v1.2/jiqi-cat-sogou-1.2.zip) | [搜狗 .ssf](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/sogou/极其猫条·星眠轻摇%201.2.ssf) | [搜狗教程](sogou/使用教程.txt) |
 | QQ 拼音 | 1.9.1 | [QQ 版 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/qq-v1.9.1/jiqi-cat-qq-1.9.1.zip) | [QQ .qpys](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/qq/极其猫条·星眠%201.9.1.qpys) | [QQ 教程](qq/使用教程.txt) |
 | 水杉输入法 | v1.3.0 / v1.2.0 | [0.9.0 双款 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/msime-v1.3.0/jiqi-cat-msime-1.3.0-windows.zip) / [旧版合一 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/msime-v1.3.0/jiqi-cat-msime-1.2.0-windows-legacy.zip) | [皮肤目录](msime/skins) | [水杉说明与教程](msime/README.md) |
-| 微软拼音 | 0.9 | [微软拼音 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/microsoft-pinyin-v0.9/jiqi-cat-microsoft-pinyin-0.9.zip) | [纯色肚皮背景](microsoft-pinyin/星眠肚皮.jpg) | [微软拼音教程](microsoft-pinyin/使用教程.txt) |
-| 微信输入法 | 0.5 | [微信版 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/wetype-v0.5/jiqi-cat-wetype-0.5.zip) | 外挂悬浮程序 | [微信版教程](wetype/使用教程.txt) |
+| 微软拼音 | 0.12 | [微软拼音 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/microsoft-pinyin-v0.12/jiqi-cat-microsoft-pinyin-0.12.zip) | [纯色肚皮背景](microsoft-pinyin/星眠肚皮.jpg) | [微软拼音教程](microsoft-pinyin/使用教程.txt) |
+| 微信输入法 | 0.7 | [微信版 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/wetype-v0.7/jiqi-cat-wetype-0.7.zip) | 外挂悬浮程序 | [微信版教程](wetype/使用教程.txt) |
 | 小狼毫 | 1.0 | [小狼毫版 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/weasel-v1.0/jiqi-cat-weasel-1.0.zip) | 定制 TSF 组件 | [小狼毫教程](weasel/使用说明.txt) |
 
 搜狗拼音和 QQ 拼音下载 ZIP 后先解压，双击对应的皮肤文件按提示启用；水杉输入法需解压后将皮肤文件夹复制到水杉外部皮肤目录，详见[水杉安装说明](msime/README.md)。打开记事本，切换到中文输入，键入 `jiqi`，先别按空格，就能看到候选框。
+
+**升级微软或微信版**时，请先右键旧版托盘猫头，选择「退出星眠」，再把新版解压到原目录。如果要换目录，请先在旧版取消自启，换目录后按需重新勾选。
 
 ## 目录结构
 
@@ -59,11 +61,11 @@
 
 [安装与还原](weasel/使用说明.txt) · [构建说明](weasel/构建说明.md) · [发布页及校验值](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/tag/weasel-v1.0)。压缩包包含对应的 GPL v3 组件源码。
 
-## 微软拼音 · 星眠
+## 微软拼音 · 星眠（外挂悬浮版）
 
 ![微软拼音横排候选栏，左侧猫头眨眼，右侧尾巴轻摆](microsoft-pinyin/preview.gif)
 
-[下载微软拼音 0.9](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/microsoft-pinyin-v0.9/jiqi-cat-microsoft-pinyin-0.9.zip)，解压后运行 **StarCat09.exe**。它在托盘运行，打字时自动跟随候选栏，无需输入特定词。右键猫头可调整肚皮厚度、暂停、退出，或开启登录时自动启动。
+[下载微软拼音 0.12](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/microsoft-pinyin-v0.12/jiqi-cat-microsoft-pinyin-0.12.zip)，解压后运行 **StarCat.exe**。它在托盘运行，打字时自动跟随候选栏，无需输入特定词。右键猫头可调整肚皮厚度、暂停、退出，或修改自启设置。
 
 要获得图中的奶白色肚皮，请在「设置 → 个性化 → 文本输入」里把自定义主题背景换成包内的 **星眠肚皮.jpg**。程序只绘制外围装饰，文字和点击区域由系统控制。
 
@@ -75,9 +77,9 @@
 
 ![微信输入法横排候选栏与星眠动画合成预览](wetype/preview.gif)
 
-[下载微信版 0.5](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/wetype-v0.5/jiqi-cat-wetype-0.5.zip)，解压到固定目录后运行 **StarCatWeType.exe**。首次运行默认开启「登录时自动启动」。右键托盘猫头可取消自启、暂停、调整肚皮厚度或退出。退出后装饰消失，输入法照常使用。
+[下载微信版 0.7](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/wetype-v0.7/jiqi-cat-wetype-0.7.zip)，解压到固定目录后运行 **StarCatWeType.exe**。首次运行默认开启「登录时自动启动」。右键托盘猫头可取消自启、暂停、调整肚皮厚度或退出。退出后装饰消失，输入法照常使用。
 
-在 Windows 11 25H2、微信输入法 3.0.4.51 下试用。快速输入时可能有短暂延迟，Windows 搜索等系统面板可能遮住装饰。程序未签名，校验值见[发布页](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/tag/wetype-v0.5)。[使用和卸载说明](wetype/使用教程.txt)
+在 Windows 11 25H2、微信输入法 3.0.4.51 下试用。快速输入时可能有短暂延迟，Windows 搜索等系统面板可能遮住装饰。程序未签名，校验值见[发布页](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/tag/wetype-v0.7)。[使用和卸载说明](wetype/使用教程.txt)
 
 ## 水杉输入法 · 星眠轻摇
 
