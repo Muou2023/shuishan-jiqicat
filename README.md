@@ -4,7 +4,7 @@
 
 ## 下载
 
-按输入法选一行。压缩包内附安装说明，**微信输入法版和微软拼音版的动画由独立外挂程序绘制，需要在后台运行。** 微信版首次运行默认开启登录自启，可在托盘关闭。
+按输入法选一行。压缩包内附安装说明，**微信输入法版和微软拼音版的动画由独立外挂程序绘制，需要在后台运行。** 微信版首次运行默认开启登录自启，微软版需右键托盘猫头勾选「登录时自动启动」。
 
 | 输入法 | 版本 | 下载压缩包 | 直接下载皮肤 | 使用说明 |
 | --- | --- | --- | --- | --- |
@@ -13,6 +13,7 @@
 | 水杉输入法 | v1.3.0 / v1.2.0 | [0.9.0 双款 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/msime-v1.3.0/jiqi-cat-msime-1.3.0-windows.zip) / [旧版合一 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/msime-v1.3.0/jiqi-cat-msime-1.2.0-windows-legacy.zip) | [皮肤目录](msime/skins) | [水杉说明与教程](msime/README.md) |
 | 微软拼音 | 0.9 | [微软拼音 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/microsoft-pinyin-v0.9/jiqi-cat-microsoft-pinyin-0.9.zip) | [纯色肚皮背景](microsoft-pinyin/星眠肚皮.jpg) | [微软拼音教程](microsoft-pinyin/使用教程.txt) |
 | 微信输入法 | 0.5 | [微信版 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/wetype-v0.5/jiqi-cat-wetype-0.5.zip) | 外挂悬浮程序 | [微信版教程](wetype/使用教程.txt) |
+| 小狼毫 | 1.0 | [小狼毫版 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/weasel-v1.0/jiqi-cat-weasel-1.0.zip) | 定制 TSF 组件 | [小狼毫教程](weasel/使用说明.txt) |
 
 搜狗拼音和 QQ 拼音下载 ZIP 后先解压，双击对应的皮肤文件按提示启用；水杉输入法需解压后将皮肤文件夹复制到水杉外部皮肤目录，详见[水杉安装说明](msime/README.md)。打开记事本，切换到中文输入，键入 `jiqi`，先别按空格，就能看到候选框。
 
@@ -23,6 +24,7 @@
 - [`sogou/`](sogou/)：Windows 搜狗拼音皮肤（`.ssf`）、使用教程与预览图
 - [`qq/`](qq/)：Windows QQ 拼音皮肤（`.qpys`）、使用教程与预览图
 - [`microsoft-pinyin/`](microsoft-pinyin/) 包含微软拼音版的使用说明、纯色背景和预览图，程序随 ZIP 发布。
+- [`weasel/`](weasel/) 包含小狼毫版预览、安装和构建说明。
 - [`wetype/`](wetype/) 包含微信输入法版的使用说明和动画预览，程序随 ZIP 发布。
 - [`msime/`](msime/)：Windows 水杉输入法移植版（0.9.0 双款包、旧版合一包、皮肤源码、说明与预览图）
 
@@ -46,6 +48,16 @@
 右键 QQ 拼音状态栏，打开「属性设置」→「外观」，选择「横排」，取消勾选「单行模式」，点击「应用」。**可以保留「多行候选」**。
 
 1.9.1 将猫头固定在左侧底图，避免展开多行时与尾巴重叠。猫头不眨眼、不摇动，右侧尾巴和星光保留动画。勾选「单行模式」可切回静态布局。
+
+## 小狼毫 · 星眠（原生动画版）
+
+![小狼毫候选窗实际渲染，猫头在左，猫尾在右](weasel/preview.png)
+
+**仅支持 Windows x64 上校验匹配的小狼毫 0.18.0。** 这是非官方修改版，动画由候选窗直接绘制，无需额外常驻程序。固定横排和星眠配色。安装会以管理员权限替换系统目录中 32 位和 64 位小狼毫组件，影响本机所有小狼毫用户。DLL 未签名。
+
+[下载 1.0](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/weasel-v1.0/jiqi-cat-weasel-1.0.zip) 并完整解压，先运行「只检查.cmd」，再双击「一键备份并替换.cmd」。可选朙月拼音默认简体。**保存工作后重启电脑**，让已打开的应用也加载新组件。升级小狼毫前建议运行「一键还原.cmd」并重启。
+
+[安装与还原](weasel/使用说明.txt) · [构建说明](weasel/构建说明.md) · [发布页及校验值](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/tag/weasel-v1.0)。压缩包包含对应的 GPL v3 组件源码。
 
 ## 微软拼音 · 星眠
 
@@ -79,11 +91,11 @@
 
 ---
 
-以上为皮肤素材合成或模拟预览。QQ 版动画素材为 25 FPS，客户端实际播放可能更慢；字号和窗口大小会随输入法设置、客户端渲染及系统缩放变化。
+小狼毫图为试用窗口实际渲染，其余为皮肤素材合成或模拟预览。QQ 版动画素材为 25 FPS，客户端实际播放可能更慢；字号和窗口大小会随输入法设置、客户端渲染及系统缩放变化。
 
 ## Contributors
 
 感谢所有为本项目提供制作、移植与支持的贡献者：
 
-- [@yyyyolo7a79-sketch](https://github.com/yyyyolo7a79-sketch) — 原作与维护（Windows 搜狗拼音、QQ 拼音皮肤及微软拼音、微信输入法动态装饰）
+- [@yyyyolo7a79-sketch](https://github.com/yyyyolo7a79-sketch) — 原作与维护（Windows 搜狗拼音、QQ 拼音皮肤、小狼毫定制版及微软拼音、微信输入法动态装饰）
 - [@Muou2023](https://github.com/Muou2023) — Windows 水杉输入法移植版（0.9.0 双款皮肤与旧版横竖排合一皮肤，[#1](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/1)）
